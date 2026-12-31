@@ -7,6 +7,12 @@ import org.springframework.web.bind.annotation.RestController;
 public class SampleApiResource {
     @GetMapping("/")
     public String hello(){
-        return "Welcome to my spring boot project";
+	    String message = "🎉 Happy New Year 2027! 🎉\n\n"
+        + "Thank you for being such a wonderful friend. 🤗 "
+        + "Your kindness and your smile made this year so much brighter. 🌟\n\n"
+        + "I hope the new year brings you good health, happy surprises, "
+        + "and everything you've been wishing for. 💫\n\n"
+        + "Here's to more laughs and good memories together! 🥂😊";
+        return message;
     }
 }
