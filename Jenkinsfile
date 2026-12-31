@@ -21,7 +21,7 @@ pipeline {
             steps {
                 sh '''
                 docker rm -f myapp || true
-                docker run -d --name myapp -p 8082:8080 myapp_img
+                docker run -d --name myapp -p 8080:8080 myapp_img
                 '''
             }
         }
