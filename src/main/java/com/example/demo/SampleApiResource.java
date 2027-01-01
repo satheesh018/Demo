@@ -6,7 +6,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class SampleApiResource {
     @GetMapping("/")
-    public String hello(){
+    public String welcome(){
 	    String message = "🎉 Happy New Year 2027! 🎉\n\n"
         + "Thank you for being such a wonderful friend. 🤗 "
         + "Your kindness and your smile made this year so much brighter. 🌟\n\n"
@@ -15,4 +15,8 @@ public class SampleApiResource {
         + "Here's to more laughs and good memories together! 🥂😊";
         return message;
     }
-}
+
+    @GetMapping("/hello")
+    public string hello(){
+	    return "Hey this is running through CI/CD";
+    }
